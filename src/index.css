@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #A664FF;
+  --color-secondary: #F37335;
+  --color-accent:  #f8f8f8;
+  --color-light:      #FAF4FF;
+  --color-dark:      #080808;
+  --color-primarygradient-start: #BA85FE;
+  --color-primarygradient-middle: #AE71FE;
+  --color-primarygradient-end: #974AFD;
+  --color-secondarygradient-start: #FDC830;
+  --color-secondarygradient-end: #F37335;
+  --color-card:    #FFFFFF;
+  --color-muted:   #6B7280;
+  --color-text:    #0F172A;
+  --color-danger:  #EF4444;
+  --color-success: #10B981;
+  --color-border:  #E6EEF8;
+}
+
+@layer utilities {
+  .scrollbar-minimal {
+    scrollbar-width: thin;
+    scrollbar-color: rgb(203 213 225) transparent;
+  }
+}

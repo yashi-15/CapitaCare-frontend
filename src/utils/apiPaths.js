@@ -1,4 +1,4 @@
-export const BASE_URL = import.meta.env.VITE_BACKEND_URL
+export const BASE_URL = "https://capita-care-backend.vercel.app/api/auth/login"
 
 export const API_PATHS = {
     AUTH: {

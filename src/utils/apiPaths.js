@@ -1,4 +1,4 @@
-export const BASE_URL = "https://capita-care-backend.vercel.app/api/auth/login"
+export const BASE_URL = "https://capitacare-backend.onrender.com"
 
 export const API_PATHS = {
     AUTH: {
